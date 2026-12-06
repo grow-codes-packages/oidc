@@ -53,7 +53,7 @@
       "package-name": "codes.grow.packages:oidc",
       "initial-version": "0.1.0",
       "skip-snapshot": true,
-      "extra-files": ["pom.xml"]
+      "extra-files": ["pom.xml", "integration/pom.xml"]
     }
   }
 }
