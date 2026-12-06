@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/grow-codes-packages/oidc/compare/rust-v0.1.2...rust-v0.1.3) (2026-12-06)
+
+
+### Dependencies
+
+* **rust:** Bump the rust group across 1 directory with 2 updates ([#16](https://github.com/grow-codes-packages/oidc/issues/16)) ([e2c994a](https://github.com/grow-codes-packages/oidc/commit/e2c994a63fbe89796c9620c03274b4ee2c723d74))
+
 ## [0.1.2](https://github.com/grow-codes-packages/oidc/compare/rust-v0.1.1...rust-v0.1.2) (2026-11-25)
 
 
