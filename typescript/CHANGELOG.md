@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/grow-codes-packages/oidc/compare/typescript-v0.1.2...typescript-v0.1.3) (2026-12-06)
+
+
+### Dependencies
+
+* **typescript:** Bump the typescript group across 1 directory with 5 updates ([#15](https://github.com/grow-codes-packages/oidc/issues/15)) ([48b4ff2](https://github.com/grow-codes-packages/oidc/commit/48b4ff2aae2962b9fd7ae444e47334f45b2c7aca))
+
 ## [0.1.2](https://github.com/grow-codes-packages/oidc/compare/typescript-v0.1.1...typescript-v0.1.2) (2026-11-25)
 
 

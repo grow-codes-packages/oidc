@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/grow-codes-packages/oidc/compare/java-v0.1.2...java-v0.1.3) (2026-12-06)
+
+
+### Dependencies
+
+* **java:** Bump the java group across 1 directory with 2 updates ([#17](https://github.com/grow-codes-packages/oidc/issues/17)) ([dbc55aa](https://github.com/grow-codes-packages/oidc/commit/dbc55aa0b7c41c3dec02dd8aec7ee60b6b2097e6))
+
 ## [0.1.2](https://github.com/grow-codes-packages/oidc/compare/java-v0.1.1...java-v0.1.2) (2026-11-25)
 
 
