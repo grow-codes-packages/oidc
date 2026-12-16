@@ -1435,8 +1435,8 @@
     },
     {
       "path": "typescript/scripts/license-check.mjs",
-      "sha256": "79538812492238eb7ed23ea318fba513b6d07be351fe1b467950e8d21fcfffc5",
-      "generated": false
+      "sha256": "4bc12c40b6538d49a308c38f7fbca2d77a93ee52ed838a558b74fbd92789b872",
+      "generated": true
     },
     {
       "path": "typescript/src/client.ts",
@@ -1606,6 +1606,11 @@
     {
       "path": "typescript/test/helpers/server.ts",
       "sha256": "31a24e143a8b6d15f82f48da75974b78862a5170f4dae8eb1e39c77bc16a991d",
+      "generated": true
+    },
+    {
+      "path": "typescript/test/license-check.test.ts",
+      "sha256": "bc1eb3d3e5f446fd545a7940a25611c826ccf60526978d9947651498f611934e",
       "generated": true
     },
     {
